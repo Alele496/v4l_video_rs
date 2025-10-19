@@ -1,0 +1,14 @@
+[package]
+name = "capture_ppm"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "capture_lib"
+path = "src/lib.rs"
+
+[dependencies]
+v4l = "0.14.0"
+anyhow = "1.0"
+# image = "0.25"    # 用于图像处理和保存
+# minifb = "0.28.0"  # 用于创建简单的窗口显示视频帧

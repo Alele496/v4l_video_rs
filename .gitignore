@@ -1,0 +1,18 @@
+// filepath: .gitignore
+# Rust build
+/target/
+/**/target/
+
+# VSCode
+.vscode/
+
+# Ignore filesystem metadata
+.DS_Store
+Thumbs.db
+
+# JetBrains
+.idea/
+*.iml
+
+# logs
+*.log

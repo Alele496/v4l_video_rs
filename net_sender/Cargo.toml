@@ -1,0 +1,9 @@
+[package]
+name = "net_sender"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+v4l = "0.14.0"
+anyhow = "1.0"
+net_frame = { path = "../net_frame" }

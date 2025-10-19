@@ -1,0 +1,14 @@
+[package]
+name = "net_receiver"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "images_conversion_lib"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1.0"
+image = "0.25"    # 用于图像处理和保存
+minifb = "0.28.0"  # 用于创建简单的窗口显示视频帧
+net_frame = { path = "../net_frame" }

@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"    # edition:2024, workspace解析器对应指定为3减少警告
+# 定义工作区成员
+members = [
+    "capture_ppm",
+]
+
+# 依赖覆盖，使用raymanfx的libv4l-rs仓库以支持MIT许可证
+[patch.crates-io]
+v4l2-sys-mit = { git = "https://github.com/raymanfx/libv4l-rs", branch = "master" }
